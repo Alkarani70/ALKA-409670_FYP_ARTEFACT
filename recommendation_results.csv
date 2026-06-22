@@ -1,0 +1,6 @@
+resource_id,title,subject,topic,difficulty,resource_type,rating,popularity,duration_minutes,recommendation_score_percent,url
+3,Machine Learning Basics,Data Science,Machine Learning,Beginner,Video,4.8,96,120,90.72,https://www.coursera.org/learn/machine-learning
+4,Classification Algorithms in Machine Learning,Data Science,Machine Learning,Intermediate,Article,4.5,84,50,60.38,https://scikit-learn.org/stable/supervised_learning.html
+17,Statistics for Data Science,Data Science,Statistics,Beginner,Course,4.8,94,140,47.8,https://www.khanacademy.org/math/statistics-probability
+8,SQL for Data Analysis,Data Science,Database,Beginner,Tutorial,4.7,91,70,47.46,https://www.w3schools.com/sql/
+19,Artificial Intelligence Overview,Artificial Intelligence,AI Basics,Beginner,Article,4.5,84,50,43.62,https://www.ibm.com/topics/artificial-intelligence
